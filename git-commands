@@ -1,0 +1,4 @@
+print("now I am learning git commands and how to use them in my projects. I will be using this file to practice git commands.")
+
+print("git init")
+print("after creating a new folder by using mkdir command, I will use git init command to initialize the folder as a git repository.")
